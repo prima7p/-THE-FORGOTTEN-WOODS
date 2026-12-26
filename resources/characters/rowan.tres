@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CharacterStatsData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/character_stats_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "rowan"
+display_name = "Rowan"
+title = "The Guardian"
+role = "Tank & Protector"
+level = 5
+max_hp = 32
+max_mp = 10
+attack = 5
+defense = 6
+movement = 3
+attack_range = 1
+crit_chance = 0.08
+model_archetype = "rowan"
+accent_color = Color(0.92, 0.68, 0.28, 1)
+starting_skill_ids = PackedStringArray("shield_bash", "guardian_shield")
+unlockable_skill_ids = PackedStringArray("iron_bastion")
+growth_hp = 6
+growth_mp = 2
+growth_attack = 1
+growth_defense = 2

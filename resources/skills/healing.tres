@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/skill_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "healing"
+display_name = "Healing"
+description = "Bathes an ally or self in emerald forest light, restoring HP and cleansing harmful debuffs."
+mp_cost = 4
+range_min = 0
+range_max = 3
+aoe_radius = 0
+cooldown = 0
+target_type = 3
+effect_type = 2
+power_multiplier = 1.4
+flat_bonus = 6
+status_id = ""
+status_duration = 0
+status_magnitude = 0
+vfx_type = "heal"
+sfx_name = "magic"
+unlock_level = 1
+grants_extra_move = false
+clears_debuffs = true

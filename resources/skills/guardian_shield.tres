@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/skill_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guardian_shield"
+display_name = "Guardian Shield"
+description = "Surrounds an ally or Rowan in a glowing ward: +4 Defense and 35% reduced damage for 2 turns."
+mp_cost = 4
+range_min = 0
+range_max = 2
+aoe_radius = 0
+cooldown = 2
+target_type = 3
+effect_type = 4
+power_multiplier = 1.0
+flat_bonus = 0
+status_id = "guardian_shield"
+status_duration = 2
+status_magnitude = 4
+vfx_type = "shield"
+sfx_name = "magic"
+unlock_level = 1
+grants_extra_move = false
+clears_debuffs = false

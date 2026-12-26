@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/skill_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "power_slash"
+display_name = "Power Slash"
+description = "A heavy glowing blade strike dealing 1.75x physical damage to an adjacent foe."
+mp_cost = 4
+range_min = 1
+range_max = 1
+aoe_radius = 0
+cooldown = 1
+target_type = 0
+effect_type = 0
+power_multiplier = 1.75
+flat_bonus = 2
+status_id = ""
+status_duration = 0
+status_magnitude = 0
+vfx_type = "power_slash"
+sfx_name = "attack"
+unlock_level = 1
+grants_extra_move = false
+clears_debuffs = false

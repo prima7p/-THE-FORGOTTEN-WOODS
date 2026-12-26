@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/skill_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "forest_blessing"
+display_name = "Forest Blessing"
+description = "Restores HP to allies in a 1-tile radius and empowers their Attack (+3) for 2 turns."
+mp_cost = 6
+range_min = 0
+range_max = 3
+aoe_radius = 1
+cooldown = 2
+target_type = 3
+effect_type = 2
+power_multiplier = 1.1
+flat_bonus = 5
+status_id = "attack_up"
+status_duration = 2
+status_magnitude = 3
+vfx_type = "heal"
+sfx_name = "magic"
+unlock_level = 6
+grants_extra_move = false
+clears_debuffs = false

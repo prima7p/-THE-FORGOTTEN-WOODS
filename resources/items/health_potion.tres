@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/systems/item_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "health_potion"
+display_name = "Forest Potion"
+description = "Sweet red berry tonic that restores 14 HP to one hero."
+category = 0
+value_gold = 15
+heal_hp = 14
+restore_mp = 0
+cures_debuffs = false
+bonus_attack = 0
+bonus_defense = 0
+bonus_max_hp = 0
+bonus_max_mp = 0
+bonus_movement = 0
+bonus_crit_chance = 0.0
+allowed_roles = PackedStringArray()

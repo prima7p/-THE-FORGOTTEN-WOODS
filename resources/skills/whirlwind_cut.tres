@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/skill_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "whirlwind_cut"
+display_name = "Whirlwind Cut"
+description = "Spinning blade arc that damages all enemies within 1 tile of the target."
+mp_cost = 6
+range_min = 1
+range_max = 1
+aoe_radius = 1
+cooldown = 2
+target_type = 0
+effect_type = 0
+power_multiplier = 1.45
+flat_bonus = 1
+status_id = ""
+status_duration = 0
+status_magnitude = 0
+vfx_type = "power_slash"
+sfx_name = "attack"
+unlock_level = 7
+grants_extra_move = false
+clears_debuffs = false

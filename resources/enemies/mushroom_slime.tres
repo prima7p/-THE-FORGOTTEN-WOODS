@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EnemyStatsData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/enemy_stats_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "mushroom_slime"
+display_name = "Mushroom Slime"
+title = "Fungal Crawler"
+level = 4
+max_hp = 16
+max_mp = 8
+attack = 5
+defense = 2
+movement = 3
+attack_range = 1
+crit_chance = 0.06
+is_boss = false
+ai_archetype = 0
+model_archetype = "mushroom_slime"
+accent_color = Color(0.88, 0.36, 0.42, 1)
+skill_ids = PackedStringArray("slime_splash")
+exp_reward = 38
+gold_reward = 18
+drop_item_id = "health_potion"

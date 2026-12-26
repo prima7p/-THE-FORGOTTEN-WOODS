@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CharacterStatsData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/character_stats_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "mira"
+display_name = "Mira"
+title = "The Wanderer"
+role = "Balanced Fighter"
+level = 6
+max_hp = 24
+max_mp = 12
+attack = 6
+defense = 3
+movement = 4
+attack_range = 1
+crit_chance = 0.15
+model_archetype = "mira"
+accent_color = Color(0.24, 0.80, 0.54, 1)
+starting_skill_ids = PackedStringArray("power_slash", "quick_step")
+unlockable_skill_ids = PackedStringArray("whirlwind_cut")
+growth_hp = 4
+growth_mp = 2
+growth_attack = 2
+growth_defense = 1

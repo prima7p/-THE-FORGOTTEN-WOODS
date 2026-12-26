@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EnemyStatsData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/enemy_stats_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "shadow_cat"
+display_name = "Shadow Cat"
+title = "Twilight Stalker"
+level = 6
+max_hp = 18
+max_mp = 12
+attack = 8
+defense = 1
+movement = 5
+attack_range = 1
+crit_chance = 0.18
+is_boss = false
+ai_archetype = 2
+model_archetype = "shadow_cat"
+accent_color = Color(0.56, 0.32, 0.85, 1)
+skill_ids = PackedStringArray("shadow_pounce")
+exp_reward = 68
+gold_reward = 36
+drop_item_id = "antidote_herb"

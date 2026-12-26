@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/skill_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "mycelium_regen"
+display_name = "Mycelium Regen"
+description = "Ancient Boss Skill: Draws vitality from the Forgotten Woods, restoring HP and fortifying Defense."
+mp_cost = 6
+range_min = 0
+range_max = 0
+aoe_radius = 0
+cooldown = 3
+target_type = 2
+effect_type = 7
+power_multiplier = 1.2
+flat_bonus = 10
+status_id = "defense_up"
+status_duration = 2
+status_magnitude = 3
+vfx_type = "heal"
+sfx_name = "magic"
+unlock_level = 1
+grants_extra_move = false
+clears_debuffs = true

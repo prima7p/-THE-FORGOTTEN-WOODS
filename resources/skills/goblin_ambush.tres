@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/skill_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "goblin_ambush"
+display_name = "Goblin Slash"
+description = "A vicious poisoned dagger strike dealing extra damage and inflicting Poison."
+mp_cost = 4
+range_min = 1
+range_max = 1
+aoe_radius = 0
+cooldown = 2
+target_type = 0
+effect_type = 0
+power_multiplier = 1.45
+flat_bonus = 1
+status_id = "poison"
+status_duration = 2
+status_magnitude = 3
+vfx_type = "slash"
+sfx_name = "attack"
+unlock_level = 1
+grants_extra_move = false
+clears_debuffs = false

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CharacterStatsData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/character_stats_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "elowen"
+display_name = "Elowen"
+title = "The Forest Mage"
+role = "Mage & Support"
+level = 5
+max_hp = 18
+max_mp = 18
+attack = 7
+defense = 2
+movement = 3
+attack_range = 3
+crit_chance = 0.12
+model_archetype = "elowen"
+accent_color = Color(0.48, 0.54, 0.96, 1)
+starting_skill_ids = PackedStringArray("fireball", "healing")
+unlockable_skill_ids = PackedStringArray("forest_blessing")
+growth_hp = 3
+growth_mp = 4
+growth_attack = 2
+growth_defense = 1

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EnemyStatsData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/enemy_stats_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "forest_goblin"
+display_name = "Forest Goblin"
+title = "Briar Raider"
+level = 5
+max_hp = 20
+max_mp = 10
+attack = 7
+defense = 2
+movement = 4
+attack_range = 1
+crit_chance = 0.12
+is_boss = false
+ai_archetype = 1
+model_archetype = "forest_goblin"
+accent_color = Color(0.45, 0.72, 0.24, 1)
+skill_ids = PackedStringArray("goblin_ambush")
+exp_reward = 52
+gold_reward = 28
+drop_item_id = "mana_dew"

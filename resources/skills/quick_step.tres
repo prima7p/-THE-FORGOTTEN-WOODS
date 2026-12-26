@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/skill_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "quick_step"
+display_name = "Quick Step"
+description = "Channels wind agility: grants +3 Movement for 2 turns and lets Mira move again this turn!"
+mp_cost = 3
+range_min = 0
+range_max = 0
+aoe_radius = 0
+cooldown = 2
+target_type = 2
+effect_type = 3
+power_multiplier = 1.0
+flat_bonus = 0
+status_id = "quick_step"
+status_duration = 2
+status_magnitude = 3
+vfx_type = "buff"
+sfx_name = "magic"
+unlock_level = 1
+grants_extra_move = true
+clears_debuffs = false
